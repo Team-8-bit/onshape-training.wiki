@@ -1,5 +1,5 @@
 # Challenge One
 
-## [Level One](./ExampleOne.md)
-## [Level Two](./ExampleTwo.md)
-## [Level Three](./ExampleThree.md)
+## [Level One](./ExampleOne)
+## [Level Two](./ExampleTwo)
+## [Level Three](./ExampleThree)
