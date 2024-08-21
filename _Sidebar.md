@@ -1,4 +1,4 @@
-# [Onshape Introduction](/OnshapeIntroduction)
+# [Onshape Introduction](../OnshapeIntroduction)
 
 <details>
 <summary>
@@ -6,6 +6,6 @@
 ## Challenges
 </summary>
 
-### [Challenge One](/ChallengeOne/Challenge)
+### [Challenge One](../ChallengeOne)
 
 </details>
