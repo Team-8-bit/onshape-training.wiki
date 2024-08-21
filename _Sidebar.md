@@ -1,8 +1,11 @@
 # [Onshape Introduction](/OnshapeIntroduction.md)
 
 <details>
-<summary>Challenges</summary>
+<summary>
 
-[Challenge One](ChallengeOne/Challenge.md)
+## Challenges
+</summary>
+
+### [Challenge One](ChallengeOne/Challenge.md)
 
 </details>
