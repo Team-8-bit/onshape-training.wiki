@@ -6,6 +6,6 @@
 ## Challenges
 </summary>
 
-### [Challenge One](ChallengeOne/Challenge)
+### [Challenge One](/ChallengeOne/Challenge)
 
 </details>
