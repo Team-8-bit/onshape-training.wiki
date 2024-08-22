@@ -29,7 +29,7 @@ Some notes while working through this:
 <details>
 <summary>How to assign materials</summary>
 
-Right click on a part and find the `Assign material for <part name>` option and click it
+Right-click on a part and find the `Assign material for <part name>` option and click it
 
 ![](media/challengeone/PartMenuMaterialHighlight.png)
 
@@ -75,7 +75,7 @@ As usual, there are step-by-step examples of a lot of these things here: https:/
 - [Bumpers](https://www.frcdesign.org/design-guide/stage2/2A-drivebaseFullDetail/#bumpers) (model and mounting)
 </details>
 
-There aren't examples there on how to do some of the things I listed, so I made a reference document that can be used as inspiration where I tried to do everything listed (mostly based on the tutorials for clarity).
+There aren't examples there on how to do some of the things I listed, so I made a reference document that can be used as inspiration where I tried to do everything listed (based on the tutorials where possible  for clarity).
 If there's something not on the list that you want to know how to do, feel free to ask and I'd be happy to help work through the best way to add it.
 
 [Reference document](https://cad.onshape.com/documents/ae6c159016d3bcd979663b7d/w/aef9cbb882b29826e5d04f57/e/3dc068f4b2c7029b6634ec03) (to make it load faster you can use simplified electronics by checking the box in the upper left, but it won't look as pretty)
