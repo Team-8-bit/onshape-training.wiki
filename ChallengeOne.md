@@ -1,7 +1,7 @@
 # Challenge One: Swerve Drivetrain
 
 In this challenge, you'll create a swerve drivetrain. 
-This is the drivetrain that we will most likely use every season as a team.
+This is the drivetrain that we will most likely use every season as a team, and it is a great starting point for learning top-down design in onshape.
 
 <details>
 <summary>Types of drivetrain</summary>
