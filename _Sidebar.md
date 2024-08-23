@@ -6,6 +6,6 @@
 ## Challenges
 </summary>
 
-### [Challenge One](ChallengeOne)
+### Coming Soon!
 
 </details>
