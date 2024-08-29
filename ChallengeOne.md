@@ -41,7 +41,7 @@ When the material window appears, search for the desired material (almost certai
 
 Here is the link to the tutorial, have fun and remember to ask questions if something doesn't make sense!
 
-https://www.frcdesign.org/design-guide/stage1/1C-designMethodology/ (don't worry about 1b, we'll get to that later)
+https://www.frcdesign.org/learning-course/stage1/1C-designMethodology/ (don't worry about 1b, we'll get to that later)
 
 ![](media/challengeone/FinalLevelOne.png)
 </details>
@@ -65,14 +65,14 @@ Some ideas of details you might want to add:
 - Holes in the crossbar for wire passthrough
 - Pocketing to reduce robot weight (this is mostly for fun, I don't know if we'd actually want to do this in-season)
 
-As usual, there are step-by-step examples of a lot of these things here: https://www.frcdesign.org/design-guide/stage2/2A-drivebaseFullDetail/
+As usual, there are step-by-step examples of a lot of these things here: https://www.frcdesign.org/learning-course/stage2/2A-drivebaseFullDetail/
 <details>
 <summary>Direct links</summary>
 
-- [Battery Mounting](https://www.frcdesign.org/design-guide/stage2/2A-drivebaseFullDetail/#battery-mounting)
-- [Electronics Mounting](https://www.frcdesign.org/design-guide/stage2/2A-drivebaseFullDetail/#electronics-mounting)
-- [Bellypan Pocketing](https://www.frcdesign.org/design-guide/stage2/2A-drivebaseFullDetail/#bellypan-pocketing)
-- [Bumpers](https://www.frcdesign.org/design-guide/stage2/2A-drivebaseFullDetail/#bumpers) (model and mounting)
+- [Battery Mounting](https://www.frcdesign.org/learning-course/stage2/2A-drivebaseFullDetail/#battery-mounting)
+- [Electronics Mounting](https://www.frcdesign.org/learning-course/stage2/2A-drivebaseFullDetail/#electronics-mounting)
+- [Bellypan Pocketing](https://www.frcdesign.org/learning-course/stage2/2A-drivebaseFullDetail/#bellypan-pocketing)
+- [Bumpers](https://www.frcdesign.org/learning-course/stage2/2A-drivebaseFullDetail/#bumpers) (model and mounting)
 </details>
 
 There aren't examples there on how to do some of the things I listed, so I made a reference document that can be used as inspiration where I tried to do everything listed (based on the tutorials where possible  for clarity).
