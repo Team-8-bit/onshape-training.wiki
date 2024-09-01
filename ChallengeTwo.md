@@ -1,8 +1,15 @@
 # Challenge Two: Pivot!
 
 This time, the goal is to learn about how to properly design a robust pivoting mechanism. This also includes learning
-how to design with belts, chains, and gears.
+how to design with belts, chains, and gears. Pivots are used in everything from intakes to shooters to pivoting
+arms/elevators, and learning how to design one is important.
 
+The different levels on this one each kind of correspond to a different project rather than building off each other in
+the same document like the last one. They should still be worked through in order however, as the concepts from each are
+carried over.
+
+Also if you haven't completed at least the second level of the [first challenge](ChallengeOne.md), make sure to do that
+before starting this one!
 
 
 <details>
@@ -39,10 +46,10 @@ https://www.frcdesign.org/learning-course/stage2/2C-deadaxlePivot/
 
 ### Level Three: More Pivot!
 
-Now that you have one pivot, why not make some more? Find a robot with a pivot and try to make one based off it! You can
-use any of the examples at the end, or find your own! It can be from any season/game. It can be for an arm, shooter,
-intake, whatever. If you don't want to make another pivot (understandable), I'd still recommend checking out some of the
-examples just to see some different ways teams approach this.
+Now that you have one pivot, why not make some more? Find a robot with a pivot and try to make one based off it! If you
+don't want to make another pivot (understandable), I'd still recommend checking out some of the examples just to see
+some different ways teams approach this. You can use any of the examples at the end, or find your own! It can be from
+any season/game. It can be for an arm, shooter, intake, whatever.
 
 Here are some important things to look at which different robots may do differently:
 
@@ -53,15 +60,18 @@ Here are some important things to look at which different robots may do differen
 - Chain tensioning
 - Full-width shaft, or two split sections
 - Position tracking (how an encoder may be mounted)
+
 </details>
 
 ### Examples
+
 Here are some examples of cool robots with pivots from the last few years:
 
 <details>
 <summary>2910 2023</summary>
 
 Basically the go-to example for a cool pivot robot
+
 - Cool chain tensioner
 - Large diameter axle
 
