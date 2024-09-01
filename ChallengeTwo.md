@@ -8,7 +8,7 @@ The different levels on this one each kind of correspond to a different project 
 the same document like the last one. They should still be worked through in order however, as the concepts from each are
 carried over.
 
-Also if you haven't completed at least the second level of the [first challenge](ChallengeOne.md), make sure to do that
+Also if you haven't completed at least the second level of the [first challenge](ChallengeOne), make sure to do that
 before starting this one!
 
 
