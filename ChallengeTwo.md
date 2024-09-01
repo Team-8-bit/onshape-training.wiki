@@ -17,7 +17,7 @@ before starting this one!
 
 ### Level One: Gearboxes
 
-This level you will be learning how to use belts and gears to design a simple gearbox. You will also learn how to find
+This level you will be learning how to use belts and gears by designing a simple gearbox. You will also learn how to find
 the correct center-to-center distance between them using onshape featurescripts.
 https://www.frcdesign.org/learning-course/stage1/1B-powerTransmissions/
 
@@ -140,8 +140,6 @@ The main thing here is the wrist pivot, the other one is not as cool
 - Off-axis encoder connected with 3d printed gears
 
 [Onshape Link](https://cad.onshape.com/documents/7b17c8664d1313c397a0fcf3/w/61b5c8329f7f5c6023f50c77/e/58bc5035e6e718d34ade872d)
-
-[Some explanation of the design](https://www.frcdesign.org/mechanism-examples/pivots/6328pivot/#behind-the-design)
 
 ![](media/challengetwo/6328Pivot.png)
 </details>
