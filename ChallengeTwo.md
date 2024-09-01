@@ -20,6 +20,9 @@ before starting this one!
 This level you will be learning how to use belts and gears to design a simple gearbox. You will also learn how to find
 the correct center-to-center distance between them using onshape featurescripts.
 https://www.frcdesign.org/learning-course/stage1/1B-powerTransmissions/
+
+![](media/challengetwo/LevelOneComplete.png)
+
 </details>
 
 
@@ -36,6 +39,8 @@ As a bonus challenge after you're done this one, try to replace the max planetar
 belt/gear/chain system like what you designed in level one!
 
 https://www.frcdesign.org/learning-course/stage2/2C-deadaxlePivot/
+
+![](media/challengetwo/LevelTwoComplete.png)
 
 </details>
 
@@ -61,9 +66,13 @@ Here are some important things to look at which different robots may do differen
 - Full-width shaft, or two split sections
 - Position tracking (how an encoder may be mounted)
 
+This is an example of one I made based on the 2910 2023 robot: https://cad.onshape.com/documents/bdc1804d074dba82a23358e3/w/d0e70ac973204c8bb1775330/e/48d80eda8c295d57163cd853
+
+![](media/challengetwo/LevelThreeExample.png)
+
 </details>
 
-### Examples
+## Examples
 
 Here are some examples of cool robots with pivots from the last few years:
 
