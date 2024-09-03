@@ -12,6 +12,8 @@ Also if you haven't completed at least the second level of the [first challenge]
 before starting this one!
 
 
+Please create your document in [this folder](https://cad.onshape.com/documents?nodeId=e88ddfb7c2e5fb07f133a912&resourceType=folder) so everyone can look at and learn from each other's designs!
+
 <details>
 <summary>Level One</summary>
 

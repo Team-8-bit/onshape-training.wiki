@@ -7,5 +7,6 @@
 </summary>
 
 ### [Swerve Drivetrain](ChallengeOne)
+### [Pivot!](ChallengeTwo)
 
 </details>
