@@ -21,7 +21,7 @@ Please create your document in [this folder](https://cad.onshape.com/documents?n
 
 This level you will be learning how to use belts and gears by designing a simple gearbox. You will also learn how to find
 the correct center-to-center distance between them using onshape featurescripts.
-https://www.frcdesign.org/learning-course/stage1/1B-powerTransmissions/
+https://www.frcdesign.org/learning-course/stage1/1B/introduction/
 
 ![](media/challengetwo/LevelOneComplete.png)
 
@@ -40,7 +40,7 @@ will definitely remember to make.
 As a bonus challenge after you're done this one, try to replace the max planetary gearboxes with a custom
 belt/gear/chain system like what you designed in level one!
 
-https://www.frcdesign.org/learning-course/stage2/2C-deadaxlePivot/
+https://www.frcdesign.org/learning-course/stage2/2C/introduction/
 
 ![](media/challengetwo/LevelTwoComplete.png)
 
